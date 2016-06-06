@@ -2,12 +2,12 @@ The Attribute Mapper in the PoC setup requires configuration and additional serv
 
 ### Required components / services
 The following services need to be deployed and configured correctly in the service registry:
-* EngineBlock 5.x branch with attribute aggregation feature
-* Attribute Aggregation
-* PDP Authz
-* eduProxy SP
+* [EngineBlock 5.x branch with attribute aggregation feature](https://github.com/OpenConext/OpenConext-engineblock/tree/5.x-dev)
+* [Attribute Aggregation](https://github.com/OpenConext/OpenConext-attribute-aggregation)
+* [PDP Authz](https://github.com/OpenConext/OpenConext-pdp)
+* [eduProxy SP](https://github.com/OpenConext/OpenConext-eduproxy)
 * [iDIN IdP](https://idin.surfconext.nl/saml2/idp/metadata.php)
-* Attribute Mapper 
+* [Attribute Mapper](https://github.com/OpenConext/OpenConext-attribute-mapper)
 
 ### Configuration of the eduProxy SP in the service registry
 Ensure the eduProxy SP is configured for attribute aggregation and authorization policy enforcement by enabling the following checks in [service registry]((https://serviceregistry.test2.surfconext.nl/)):
