@@ -6,7 +6,7 @@ The following services need to be deployed and configured correctly in the servi
 * Attribute Aggregation
 * PDP Authz
 * eduProxy SP
-* iDIN IdP
+* [iDIN IdP](https://idin.surfconext.nl/saml2/idp/metadata.php)
 * Attribute Mapper 
 
 ### Configuration of the eduProxy SP in the service registry
@@ -14,7 +14,7 @@ Ensure the eduProxy SP is configured for attribute aggregation and authorization
 * coin:attribute_aggregation_required
 * coin:policy_enforcement_decision_required
 
-Ensure the eduProxy SP can only access the iDIN IdP and vice versa.
+Ensure the eduProxy SP can only access the iDIN IdP and vice versa. Ensure the eduProxy receives the `urn:oasis:names:tc:SAML:1.1:nameid-format:unspecified` nameID and add `https://eduproxy.test2.surfconext.nl/saml/SSO` as the AssertionConsumerService.
 
 ### Attribute Aggregation
 Add an [attribute aggregation](https://aa.test2.surfconext.nl) for the eduProxy SP and at a minimal add the iDIN Attribute Authority with all attributes. 
